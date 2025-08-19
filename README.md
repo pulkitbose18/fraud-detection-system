@@ -56,7 +56,7 @@ The project uses a synthetic financial dataset simulating mobile money transacti
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/fraud-detection-system.git
+   git clone https://github.com/pulkitbose18/fraud-detection-system.git
    cd fraud-detection-system
    ```
 
@@ -249,7 +249,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-Project Link: [https://github.com/yourusername/fraud-detection-system](https://github.com/yourusername/fraud-detection-system)
+Project Link: [https://github.com/pulkitbose18/fraud-detection-system](https://github.com/pulkitbose18/fraud-detection-system)
 
 ---
 
