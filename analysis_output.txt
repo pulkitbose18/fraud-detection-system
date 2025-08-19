@@ -1,0 +1,43 @@
+--- Analysis of False Negatives (Fraud the Model Missed) ---
+Number of missed fraud cases: 17
+
+Transaction types for missed fraud:
+type_CASH_OUT    15
+type_TRANSFER     2
+dtype: int64
+
+Key stats for missed fraud (False Negatives):
+              amount  ...  amount_to_oldbalance_orig_ratio
+count      17.000000  ...                     1.700000e+01
+mean   130939.928824  ...                     2.841125e+11
+std    102836.560507  ...                     7.790742e+11
+min      1055.000000  ...                     1.000000e+00
+25%     40458.000000  ...                     1.000000e+00
+50%    121626.820000  ...                     1.000000e+00
+75%    199870.290000  ...                     1.000000e+00
+max    305627.000000  ...                     2.779709e+12
+
+[8 rows x 5 columns]
+
+============================================================
+
+--- Analysis of False Positives (Legitimate Transactions Flagged as Fraud) ---
+Number of wrongly flagged cases: 472
+
+Transaction types for wrongly flagged transactions:
+type_CASH_OUT    462
+type_TRANSFER     10
+dtype: int64
+
+Key stats for wrongly flagged transactions (False Positives):
+              amount  ...  amount_to_oldbalance_orig_ratio
+count     472.000000  ...                     4.720000e+02
+mean   123135.802945  ...                     3.263306e+10
+std    115568.767963  ...                     2.371297e+11
+min       877.030000  ...                     9.755265e-01
+25%     42147.700000  ...                     9.978029e-01
+50%     93501.485000  ...                     1.001414e+00
+75%    163780.817500  ...                     1.005255e+00
+max    695156.640000  ...                     2.915977e+12
+
+[8 rows x 5 columns]

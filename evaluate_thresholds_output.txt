@@ -1,0 +1,49 @@
+Dataset loaded successfully.
+Model loaded successfully.
+
+Evaluating model performance at different thresholds...
+
+--- Threshold: 0.1 ---
+Precision (Fraud): 0.0579
+Recall (Fraud): 0.9988
+F1-Score (Fraud): 0.1094
+
+--- Threshold: 0.2 ---
+Precision (Fraud): 0.0783
+Recall (Fraud): 0.9988
+F1-Score (Fraud): 0.1453
+
+--- Threshold: 0.3 ---
+Precision (Fraud): 0.1002
+Recall (Fraud): 0.9988
+F1-Score (Fraud): 0.1821
+
+--- Threshold: 0.4 ---
+Precision (Fraud): 0.1223
+Recall (Fraud): 0.9988
+F1-Score (Fraud): 0.2179
+
+--- Threshold: 0.5 ---
+Precision (Fraud): 0.1448
+Recall (Fraud): 0.9988
+F1-Score (Fraud): 0.2530
+
+--- Threshold: 0.6 ---
+Precision (Fraud): 0.1699
+Recall (Fraud): 0.9982
+F1-Score (Fraud): 0.2904
+
+--- Threshold: 0.7 ---
+Precision (Fraud): 0.1955
+Recall (Fraud): 0.9957
+F1-Score (Fraud): 0.3268
+
+--- Threshold: 0.8 ---
+Precision (Fraud): 0.2590
+Recall (Fraud): 0.9921
+F1-Score (Fraud): 0.4107
+
+--- Threshold: 0.9 ---
+Precision (Fraud): 0.4265
+Recall (Fraud): 0.9763
+F1-Score (Fraud): 0.5936

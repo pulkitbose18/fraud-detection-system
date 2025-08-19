@@ -1,0 +1,43 @@
+D:\proggramming\proggramming\urgent task\venv\lib\site-packages\xgboost\core.py:729: UserWarning: [12:47:44] WARNING: C:\actions-runner\_work\xgboost\xgboost\src\common\error_msg.cc:58: Falling back to prediction using DMatrix due to mismatched devices. This might lead to higher memory usage and slower performance. XGBoost is running on: cuda:0, while the input data is on: cpu.
+Potential solutions:
+- Use a data structure that matches the device ordinal in the booster.
+- Set the device for booster before call to inplace_predict.
+
+This warning will only be shown once.
+
+  return func(**kwargs)
+Full dataset loaded successfully.
+Starting data preprocessing and feature engineering...
+New 'is_exact_drain' feature created.
+Data preparation complete.
+
+Training the final, optimized model on the full dataset...
+Model training complete.
+
+Evaluating final model performance...
+
+Final Classification Report:
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00   1270881
+           1       1.00      1.00      1.00      1643
+
+    accuracy                           1.00   1272524
+   macro avg       1.00      1.00      1.00   1272524
+weighted avg       1.00      1.00      1.00   1272524
+
+
+Final model saved to 'final_fraud_detection_model.joblib'
+
+Feature Importances:
+                            feature  importance
+19                   is_exact_drain    0.817115
+7                 balance_diff_orig    0.099567
+17                    type_TRANSFER    0.021108
+3                    newbalanceOrig    0.019631
+9   amount_to_oldbalance_orig_ratio    0.007278
+6                    isFlaggedFraud    0.006620
+14                    type_CASH_OUT    0.005627
+11             is_zero_balance_orig    0.004409
+18          is_cashout_and_transfer    0.003767
+10  amount_to_oldbalance_dest_ratio    0.002839
